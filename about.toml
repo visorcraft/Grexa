@@ -26,4 +26,6 @@ accepted = [
     "Zlib",
     # Mirrors deny.toml [licenses].allow.
     "CC0-1.0",
+    # Boost Software License (`xxhash-rust` via `notify` 9). Mirrors deny.toml.
+    "BSL-1.0",
 ]

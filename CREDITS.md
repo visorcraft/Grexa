@@ -138,6 +138,7 @@ GPL-3.0-only is compatible with all licenses listed above. Specifically:
 - `Zlib` (used by `zlib-rs`, `foldhash`) is FSF-approved as GPL-compatible.
 - `0BSD` (used by `adler2`) is a public-domain-equivalent permissive license, GPL-compatible.
 - `CDLA-Permissive-2.0` (used by `webpki-roots`) is a permissive license whose terms are compatible with redistribution under GPL-3.0.
+- `BSL-1.0` (used by `xxhash-rust`, pulled in by `notify` 9) is the Boost Software License, a permissive OSI-approved license, GPL-compatible.
 
 The deny.toml allowlist enforces this. New licenses outside the
 allowlist fail the `cargo deny check` step in CI.

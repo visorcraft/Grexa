@@ -63,6 +63,9 @@ allow = [
     "0BSD",
     # CC0-1.0 — public-domain dedication (used by `notify`); GPL-compatible per FSF.
     "CC0-1.0",
+    # BSL-1.0 — Boost Software License 1.0 (used by `xxhash-rust`, pulled in by
+    # `notify` 9). Permissive and OSI-approved; GPL-compatible.
+    "BSL-1.0",
 ]
 confidence-threshold = 0.93
 

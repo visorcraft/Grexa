@@ -34,6 +34,7 @@ remove the independent embedding option.
 | `Apache-2.0` |
 | `Apache-2.0 WITH LLVM-exception` |
 | `BSD-3-Clause` |
+| `BSL-1.0` |
 | `CC0-1.0` |
 | `CDLA-Permissive-2.0` |
 | `GPL-3.0-only` |
