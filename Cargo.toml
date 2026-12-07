@@ -44,7 +44,7 @@ cxx-qt-lib = { version = "0.10", features = ["qt_gui", "qt_qml"] }
 cxx-qt-build = "0.10"
 qt-build-utils = "0.10"
 unicode-normalization = "0.1"
-fancy-regex = "0.20"
+fancy-regex = "0.21"
 chardetng = "1.0"
 icu_casemap = "2.2"
 icu_locale_core = "2.2"
