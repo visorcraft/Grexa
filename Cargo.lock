@@ -352,18 +352,18 @@ dependencies = [
 
 [[package]]
 name = "bon"
-version = "3.10.3"
+version = "3.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a05442cd7005532d0cfedec676b5b9333d2b4c7c3afabe2b1a9ce2742fbe2ee6"
+checksum = "7ed3b5bb051fa6dea4d3c76a53381fc77e0db320d30da832cdd1d5c1257b2206"
 dependencies = [
  "bon-macros",
 ]
 
 [[package]]
 name = "bon-macros"
-version = "3.10.3"
+version = "3.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "93833e97ac7c46ba97045afcf247238c27057538fcf2f06344662ddd5f567be6"
+checksum = "7b8a07831e6b0d9038b116b052b6534bfb96d7a2363c77dcb3a141368bec7b42"
 dependencies = [
  "darling",
  "ident_case",
@@ -1045,7 +1045,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -1259,14 +1259,13 @@ dependencies = [
 
 [[package]]
 name = "git2"
-version = "0.21.0"
+version = "0.22.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ddddbf932745a6be37109b6112d3ee09696106f848449069d3a57bba937ab82e"
+checksum = "c497be5cd0f0d090cea6eb2dfc4a241900a884379509ab78d7cca2a30f5b8150"
 dependencies = [
  "bitflags",
  "libc",
  "libgit2-sys",
- "log",
 ]
 
 [[package]]
@@ -1762,9 +1761,9 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
 name = "libgit2-sys"
-version = "0.18.8+1.9.7"
+version = "0.19.0+2.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7f7c568b25d7489bc3fb2988ed69ab111d2944d2f5fec3d5c987fe545ea97b50"
+checksum = "0124c60fca92c1c21f68e342143c8f40e8731af94856c6bfde41ef0ee2de0750"
 dependencies = [
  "cc",
  "libc",
@@ -2352,7 +2351,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -2667,7 +2666,7 @@ dependencies = [
  "getrandom 0.4.3",
  "once_cell",
  "rustix",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
@@ -3103,9 +3102,9 @@ checksum = "accd4ea62f7bb7a82fe23066fb0957d48ef677f6eeb8215f372f52e48bb32426"
 
 [[package]]
 name = "vergen"
-version = "10.1.0"
+version = "10.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a1e657ec41dc2e06c78ab6f8228914c6e8c4b604b485d8f7436f4081e8565938"
+checksum = "06bd9c31c281aca7e0c93438934589dccef2370873e262e82abb2d7a3c2547c2"
 dependencies = [
  "anyhow",
  "bon",
@@ -3115,9 +3114,9 @@ dependencies = [
 
 [[package]]
 name = "vergen-git2"
-version = "10.1.0"
+version = "10.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d32a1b5f12a10d60d98aec8839bc4b90f75b79d96e3522a693436cb030aae261"
+checksum = "986a1b5df69c050a66c8e3b1fdf4a810e2ce34bb9e08213434abc675ff2491b0"
 dependencies = [
  "anyhow",
  "bon",
@@ -3130,9 +3129,9 @@ dependencies = [
 
 [[package]]
 name = "vergen-lib"
-version = "10.1.0"
+version = "10.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d7693a14090017adc8eac3c3af50fa3b502b567e85b9f524ee089be122021d50"
+checksum = "a4ad6d15f7763865073875e9cbee591b1674f0d58e845cfe7373bb1a6787af80"
 dependencies = [
  "anyhow",
  "bon",
@@ -3239,7 +3238,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
